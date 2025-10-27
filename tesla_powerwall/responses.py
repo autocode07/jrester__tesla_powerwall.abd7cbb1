@@ -59,7 +59,8 @@ class MeterResponse(ResponseBase):
     def get_power(self, precision=DEFAULT_KW_ROUND_PERSICION) -> float:
         return convert_to_kw(self.instant_power, precision)
 
-    def is_active(self, precision=DEFAULT_KW_ROUND_PERSICION) -> bool:
+    def is_active(self, precision=DEFAULT_KW_ROUND_PERSICION) ->bool:
+        """TODO: Implement this function"""
         return self.get_power(precision) != 0
 
     def is_drawing_from(self, precision=DEFAULT_KW_ROUND_PERSICION) -> bool:
