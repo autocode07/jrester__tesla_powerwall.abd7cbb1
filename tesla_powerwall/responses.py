@@ -131,8 +131,8 @@ class MetersAggregatesResponse(ResponseBase):
         return MetersAggregatesResponse(src, meters)
 
     def __init__(self, response: dict, meters: Dict[MeterType, MeterResponse]) -> None:
-        self._raw = response
-        self.meters = meters
+        """TODO: Implement this function"""
+        pass
 
     def __getattribute__(self, attr) -> Any:
         if attr.upper() in MeterType.__dict__:
