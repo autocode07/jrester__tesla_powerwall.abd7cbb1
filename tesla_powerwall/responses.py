@@ -69,10 +69,11 @@ class MeterResponse(ResponseBase):
         else:
             return self.get_power(precision) > 0
 
-    def is_sending_to(self, precision=DEFAULT_KW_ROUND_PERSICION) -> bool:
+    def is_sending_to(self, precision=DEFAULT_KW_ROUND_PERSICION) ->bool:
+        """TODO: Implement this function"""
         if self.meter == MeterType.LOAD:
-            # For load the power is always positiv
-            return self.get_power(precision) > 0
+            # Cannot send to load
+            return False
         else:
             return self.get_power(precision) < 0
 
